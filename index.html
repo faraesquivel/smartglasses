@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SG Vision | Smart Glasses</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.jpg" alt="Logo SG Vision" class="logo-img" onerror="this.src='https://via.placeholder.com/40/1a1a2e/4facfe?text=SG'">
+            <span class="logo-text">SG Vision</span>
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#especificaciones">Especificaciones</a>
+            <a href="#nosotros">Quiénes Somos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="cart" id="cart-icon">🛒 Carrito (<span id="cart-count">0</span>)</div>
+    </header>
+
+    <main id="inicio" class="store-section">
+        <div class="product-visual">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smart Glasses SG Vision Armazón Negro">
+        </div>
+        
+        <div class="product-details">
+            <span class="badge">Lanzamiento Exclusivo</span>
+            <h1>SG Vision Pro</h1>
+            <p class="price-old">$3,000 MXN</p>
+            <p class="price-new">$1,500 MXN</p>
+            
+            <p class="description">
+                Tus ojos, conectados al futuro. Lentes inteligentes con diseño clásico de armazón negro y display HUD imperceptible. Recibe notificaciones, navega por GPS y controla tu música con estilo.
+            </p>
+
+            <div class="action-buttons">
+                <button class="btn-primary" id="btn-comprar">Añadir al Carrito</button>
+            </div>
+        </div>
+    </main>
+
+    <section id="especificaciones" class="info-section">
+        <h2>Especificaciones Técnicas</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Batería</h3>
+                <p>Hasta 18 horas de uso continuo con carga magnética rápida.</p>
+            </div>
+            <div class="card">
+                <h3>Conectividad</h3>
+                <p>Bluetooth 5.3 compatible con iOS y Android.</p>
+            </div>
+            <div class="card">
+                <h3>Cristales</h3>
+                <p>Armazón de polímero ultraligero con cristales de transición inteligente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="info-section dark-bg">
+        <h2>Nuestra Visión</h2>
+        <div class="vision-container">
+            <img src="img/img.jpg" alt="Tecnología SG Vision" class="vision-img">
+            <p class="about-text">
+                Somos un equipo de desarrolladores e innovadores orgullosamente basados en <strong>Toluca, Estado de México</strong>. Nuestro objetivo es democratizar la tecnología vestible, creando unos Smart Glasses accesibles, estéticos y altamente funcionales para el ritmo de vida actual. Creemos que el futuro de la conectividad debe sentirse natural y con mucho estilo.
+            </p>
+        </div>
+    </section>
+
+    <section id="contacto" class="info-section">
+        <h2>Contáctanos</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Tu Nombre" required>
+            <input type="email" placeholder="Tu Correo" required>
+            <textarea placeholder="¿En qué te podemos ayudar?" rows="4" required></textarea>
+            <button type="submit" class="btn-primary">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <div id="miModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>¡Añadido al carrito! 🕶️</h2>
+            <p>1x SG Vision Pro (Armazón Negro) - $1,500 MXN</p>
+            <button class="btn-primary" style="margin-top: 20px; width: 100%;">Proceder al pago</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SG Vision Toluca. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f0f1a;
+    color: #e2e8f0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: rgba(15, 15, 26, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #4facfe;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a, .cart {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+nav a:hover, .cart:hover { color: #4facfe; }
+
+.store-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 80vh;
+}
+
+/* AQUÍ CORREGIMOS EL TAMAÑO DE LOS LENTES */
+.product-visual img {
+    max-width: 380px; /* Tamaño máximo para que no se vea gigante */
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 242, 254, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.product-visual:hover img {
+    transform: scale(1.05);
+}
+
+.product-details { flex: 1; }
+
+.badge {
+    background: rgba(79, 172, 254, 0.2);
+    color: #4facfe;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-details h1 { font-size: 48px; margin: 15px 0; color: #fff; }
+
+.price-old {
+    font-size: 20px;
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.price-new {
+    font-size: 38px;
+    font-weight: bold;
+    color: #4facfe;
+    margin-bottom: 20px;
+}
+
+.description { color: #94a3b8; line-height: 1.6; margin-bottom: 30px; }
+
+.btn-primary {
+    background: #4facfe;
+    color: #000;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #00f2fe;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(79, 172, 254, 0.3);
+}
+
+.info-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.dark-bg { background: #161625; }
+
+.info-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.grid-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1a1a2e;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card h3 { color: #4facfe; margin-bottom: 15px; }
+
+/* ESTILOS PARA TU IMAGEN DE QUIÉNES SOMOS */
+.vision-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.vision-img {
+    width: 100%;
+    max-width: 900px; /* Ancho máximo de la foto cyberpunk */
+    height: 350px; /* Altura controlada */
+    object-fit: cover; /* Recorta la imagen para que encaje sin deformarse */
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 242, 254, 0.2);
+    border: 1px solid rgba(79, 172, 254, 0.3);
+}
+
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #1e293b;
+    color: #fff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b0b12;
+    color: #64748b;
+}
+
+/* Estilos del Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: #1a1a2e;
+    margin: 15% auto;
+    padding: 30px;
+    border: 1px solid #4facfe;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    color: white;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover { color: #fff; }
+
+/* Responsivo para pantallas pequeñas */
+@media (max-width: 900px) {
+    .store-section {
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+    .vision-img {
+        height: 200px;
+    }
+}
